@@ -1,0 +1,13 @@
+repo-kamu/
+├── index.html
+└── assets/
+    ├── banner-logo.jpg
+    ├── mio-m3.jpg
+    ├── beat-2014.jpg
+    ├── beat-2017-2019.jpg
+    ├── beat-2020-2025.jpg
+    ├── scoopy.jpg
+    ├── vario.jpg
+    ├── nmax.jpg
+    ├── pcx.jpg
+    └── klx.jpg
